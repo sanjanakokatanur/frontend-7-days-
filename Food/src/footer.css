@@ -1,0 +1,44 @@
+.heading-style{
+    color: rgb(red, green, blue);
+    background-color: reg;
+    height: 150px;
+    width: 1000;
+    display: flex;
+    justify-content: space-between;
+    background-color:rgb(228, 222, 222);
+
+}
+.image{
+    height: 80px;
+    width: 80px;
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(223, 37, 37);
+}
+.button{
+    background-color: rgb(rgb(196, 190, 190), rgb(21, 143, 21), rgb(82, 82, 187));
+    width: 100px;
+    height: 50px;
+    background-color: rgb(216, 203, 202);
+
+}
+.options{
+    display: flex;
+    gap: 10px;
+    background-color: rgb(236, 13, 13);
+    text-decoration-color: rgb(184, 11, 11);
+}
+.search{
+    height: 50px;
+    width: 900px;
+    border-radius: 10px;
+    margin-right: 200px;
+    margin-left: 50px;
+    background-color: rgb(245, 13, 13);
+
+}
+.public{
+    display: flex;
+    flex-direction: row;
+    
+}
